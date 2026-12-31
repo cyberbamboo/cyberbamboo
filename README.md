@@ -2,8 +2,8 @@
   <img src="https://64.media.tumblr.com/220126b13c5b2eae941d052914216245/482366ecbc89eabb-a9/s1280x1920/d81a2bd0528798945c4093207dd63ca008a79ac6.pnj" width="600">
 </p>
 <p align="center">
-  <img src="https://64.media.tumblr.com/b41023f3f2f0cffc6677545435a85081/c3027401b1d483fb-7d/s2048x3072/44685ee9ee42d92c919f13145856d492a0e88e52.pnj" width="450">
-  <img src="https://64.media.tumblr.com/10a27b02319a3872e73296adaf234c8e/482366ecbc89eabb-21/s1280x1920/e6c9344f70ae004cbf89c76aaabb48244ea5daeb.pnj" width="400">
+  <img src="https://64.media.tumblr.com/b41023f3f2f0cffc6677545435a85081/c3027401b1d483fb-7d/s2048x3072/44685ee9ee42d92c919f13145856d492a0e88e52.pnj" width="250">
+  <img src="https://64.media.tumblr.com/10a27b02319a3872e73296adaf234c8e/482366ecbc89eabb-21/s1280x1920/e6c9344f70ae004cbf89c76aaabb48244ea5daeb.pnj" width="200">
 </p>
 <p align="center">
   <img src="https://64.media.tumblr.com/8f9d8c4e9a69efc642c9687a9bbec332/482366ecbc89eabb-68/s1280x1920/303f5690f19687e77c0d3ca8de3f96e31be6c178.pnj" width="600">
