@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="https://64.media.tumblr.com/eb236f1ab94f3db99e7547209052e5e8/7f83507cde77b0aa-f5/s2048x3072/7292e9b3dd926d7a4e103a67c7d0cc9bb124b171.pnj" width="650">
+</p>
+<p align="center">
   <img src="https://64.media.tumblr.com/220126b13c5b2eae941d052914216245/482366ecbc89eabb-a9/s1280x1920/d81a2bd0528798945c4093207dd63ca008a79ac6.pnj" width="600">
 </p>
 <p align="center">
@@ -7,6 +10,11 @@
 </p>
 <p align="center">
   <img src="https://64.media.tumblr.com/8f9d8c4e9a69efc642c9687a9bbec332/482366ecbc89eabb-68/s1280x1920/303f5690f19687e77c0d3ca8de3f96e31be6c178.pnj" width="600">
+</p>
+<p align="center">
+  <img src="https://64.media.tumblr.com/7e14c37a18685771dcea4363a7239d6b/b59ab50ae9a5c815-51/s640x960/6ad9dfac606ed1649ad3d8b46c3664ad5466ca82.gifv" width="100">
+  <img src="https://64.media.tumblr.com/0f2fe189d7b947fb0258ed4d59aafa17/b59ab50ae9a5c815-d8/s640x960/1c4368ab74847a58d8fb00e2d64dcf0c63f005bc.gifv" width="100">
+  <img src="https://64.media.tumblr.com/0a81e3a8ea65740e7606c192c904016a/b59ab50ae9a5c815-68/s640x960/1f6e03f5c412d6299d2fe2c96dac07ead0d3572f.gifv" width="100">
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=cyberbamboo&label=visitors&color=000000&style=flat" alt="Profile views">
