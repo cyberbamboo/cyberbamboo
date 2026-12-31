@@ -31,6 +31,11 @@
 </p>
 
 </details>
+<p align="center">
+  <a href="https://cyberbamboo.atabook.org/">
+    <img src="https://img.shields.io/badge/♡_新book-DC143C?style=flat&labelColor=1a1a1a" alt="Atabook">
+  </a>
+</p>
 
 
 ---
