@@ -43,3 +43,6 @@
 <p align="center">
   <img src="https://64.media.tumblr.com/8794dd75990b9b5fa4b077d2654f1e10/482366ecbc89eabb-cc/s2048x3072/bac49b205bc574f83ca83649faffc0164e2483ef.pnj" width="600">
 </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=22&pause=1500&color=DC143C&center=true&vCenter=true&width=600&lines=Humanity+is+beautiful.." alt="Typing animation">
+</p>
