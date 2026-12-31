@@ -36,7 +36,7 @@
   <br><br>
   「 ✦ 𝗳𝗮𝗻𝗱𝗼𝗺𝘀 ✦ 」danganronpa, rick and morty, kevin spencer, haunted hotel, dmc, looney tunes, zero day, chiikawa, fact attack adventures, eddsworld, south park, legend of zelda, uglydolls, rdr2, gta, nullscape, dandy's world
   
-  「 ✦ 𝗺𝘂𝘀𝗶𝗰 ✦ 」underscores, tiffany day, lexie liu, aespa, charli xcx, ninajirachi, frost children, f5ve, kimj, the deep, porter robinson, tinashe, rebecca black, cavetown, beabadoobee, ricky montgomery, after, nate sib, 2hollis, bladee, mechatok, ecco2k, bjork, fka twigs, arca, artms, chase atlantic, gfoty, grimes, sophie, green day, tsubi club, plave
+  「 ✦ 𝗺𝘂𝘀𝗶𝗰 ✦ 」underscores, yves, tiffany day, lexie liu, aespa, charli xcx, ninajirachi, frost children, f5ve, kimj, the deep, porter robinson, tinashe, rebecca black, cavetown, beabadoobee, ricky montgomery, after, nate sib, 2hollis, bladee, mechatok, ecco2k, bjork, fka twigs, arca, artms, chase atlantic, gfoty, grimes, sophie, green day, tsubi club, plave
 </p>
 
 </details>
