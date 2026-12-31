@@ -17,7 +17,7 @@
   <img src="https://64.media.tumblr.com/0a81e3a8ea65740e7606c192c904016a/b59ab50ae9a5c815-68/s640x960/1f6e03f5c412d6299d2fe2c96dac07ead0d3572f.gifv" width="100">
 </p>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cyberbamboo&label=visitors&color=000000&style=flat" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=cyberbamboo&label=anthropologists&color=000000&style=flat" alt="Profile views">
 </p>
 <details>
 <summary align="center"> ⠀︵⠀іᥒ𝗍ᥱrᥱs𝗍s ⠀◌Ⳋ </summary>
