@@ -34,7 +34,7 @@
 <p align="center">
   <img src="https://64.media.tumblr.com/88745969766759f49b614772cc8d2256/e00b9087bb548dfd-9e/s1280x1920/7679776a5f6f5d416e1a204d61849ce511c04343.pnj" width="200">
   <br><br>
-  「 ✦ 𝗳𝗮𝗻𝗱𝗼𝗺𝘀 ✦ 」danganronpa, rick and morty, kevin spencer, haunted hotel, dmc, looney tunes, zero day, chiikawa, fact attack adventures, eddsworld, south park, legend of zelda, uglydolls, rdr2, gta, nullscape, dandy's world
+  「 ✦ 𝗳𝗮𝗻𝗱𝗼𝗺𝘀 ✦ 」danganronpa, rick and morty, kevin spencer, haunted hotel, dmc, looney tunes, zero day, chiikawa, fact attack adventures, eddsworld, south park, legend of zelda, uglydolls, rdr2, gta, nullscape, dandy's world, eltingville club, your favorite martian, creepypasta, dave and bambi, atla
   
   「 ✦ 𝗺𝘂𝘀𝗶𝗰 ✦ 」underscores, yves, tiffany day, lexie liu, aespa, charli xcx, ninajirachi, frost children, f5ve, kimj, the deep, porter robinson, tinashe, rebecca black, cavetown, beabadoobee, ricky montgomery, after, nate sib, 2hollis, bladee, mechatok, ecco2k, bjork, fka twigs, arca, artms, chase atlantic, gfoty, grimes, sophie, green day, tsubi club, plave
 </p>
