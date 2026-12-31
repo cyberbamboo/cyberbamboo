@@ -23,7 +23,7 @@
 <summary align="center"> ⠀︵⠀іᥒ𝗍ᥱrᥱs𝗍s ⠀◌Ⳋ </summary>
 
 <p align="center">
-  <img src="character.png" width="200">
+  <img src="https://64.media.tumblr.com/88745969766759f49b614772cc8d2256/e00b9087bb548dfd-9e/s1280x1920/7679776a5f6f5d416e1a204d61849ce511c04343.pnj" width="200">
   <br><br>
   「 ✦ 𝗳𝗮𝗻𝗱𝗼𝗺𝘀 ✦ 」danganronpa, rick and morty, kevin spencer, haunted hotel, dmc, looney tunes, zero day, chiikawa, fact attack adventures, eddsworld, south park, legend of zelda, uglydolls, rdr2, gta, nullscape, dandy's world
   
